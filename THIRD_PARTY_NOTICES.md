@@ -30,6 +30,13 @@ normalisation, temperature 1.9134, threshold 0.31).
 | imageio-ffmpeg | BSD-2-Clause; bundles an FFmpeg binary (LGPL or GPL depending on the build) |
 | pytest, onnx (development only) | MIT, Apache-2.0 |
 
+## Website assets
+
+| Asset | Source | Licence |
+|---|---|---|
+| Inter typeface | loaded from Google Fonts at run time | SIL Open Font License 1.1 |
+| Icon shapes in `ui/icons.py` | drawn in the style of, and in part adapted from, Lucide (https://lucide.dev) | ISC |
+
 FFmpeg is used only as a separate executable and library for decoding uploaded media.
 
 ## Reference project
